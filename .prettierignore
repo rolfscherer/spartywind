@@ -1,0 +1,6 @@
+# add files you wish to ignore here
+doc/
+lib/
+dist/
+node_modules/
+schematics/ng-add/files

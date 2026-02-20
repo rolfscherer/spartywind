@@ -1,0 +1,94 @@
+sudo nano /etc/nginx/sites-available/spartywind.com
+
+********************
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name spartywind.com spartywind.com;
+
+    root /var/www/html/browser; # Pfad zu deinem Angular 'browser' Build
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+********************
+
+sudo apt update
+sudo apt install nodejs npm -y
+
+sudo ln -s /etc/nginx/sites-available/spartywind.com /etc/nginx/sites-enabled/
+sudo nginx -t
+sudo systemctl reload nginx
+
+sudo certbot --nginx -d spartywind.com -d www.spartywind.com
+
+sudo certbot renew --dry-run
+
+
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hetzner CAX41 - Deployment Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: white; font-family: sans-serif; }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    <div class="max-w-md p-8 bg-slate-800 rounded-2xl shadow-2xl border border-slate-700">
+        <div class="flex items-center space-x-3 mb-6">
+            <div class="h-3 w-3 bg-green-500 rounded-full animate-pulse"></div>
+            <h1 class="text-xl font-bold tracking-tight">Server Online</h1>
+        </div>
+
+        <p class="text-slate-400 mb-4">
+            Dein <strong>Hetzner CAX41</strong> (Ubuntu) ist korrekt konfiguriert.
+            Nginx liefert diese Datei sicher über HTTPS aus.
+        </p>
+
+        <div class="space-y-2 text-sm">
+            <div class="flex justify-between py-2 border-b border-slate-700">
+                <span class="text-slate-500">Status</span>
+                <span class="text-green-400 font-mono">SSL Aktiv</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-slate-700">
+                <span class="text-slate-500">Framework</span>
+                <span class="text-blue-400 font-mono">Ready for Angular</span>
+            </div>
+        </div>
+
+        <button onclick="location.reload()" class="mt-8 w-full bg-blue-600 hover:bg-blue-500 text-white font-semibold py-2 px-4 rounded-lg transition-colors">
+            Seite aktualisieren
+        </button>
+    </div>
+</body>
+</html>
+
+pm2 start dist/spartywind/server/server.mjs --name "spartywind"
+pm2 save
+sudo systemctl restart nginx
+
+pm2 start server/dist/index.js --name "spartywind-server"
+pm2 save
+
+
+Backend-Logs: pm2 logs spartywind
+Nginx-Fehler: sudo tail -f /var/log/nginx/error.log
+
+cd dev/sparty/
+git pull
+npm install
+npm run build
+
+cp -r ./dist/spartywind/browser /var/www/html/spartywind.com/
+
+pm2 restart spartywind
+
+
+

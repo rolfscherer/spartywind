@@ -1,0 +1,47 @@
+<div class="h-screen overflow-hidden bg-gray-100 dark:bg-zinc-950 flex justify-center">
+  <div
+    hlmSidebarWrapper
+    class="flex h-full w-full overflow-hidden transition-all duration-300"
+    [class.max-w-screen-xl]="layoutService.isLimitedWidth()"
+    [class.shadow-2xl]="layoutService.isLimitedWidth()"
+    [class.border-x]="layoutService.isLimitedWidth()"
+    [class.border-slate-200]="layoutService.isLimitedWidth()"
+    [class.dark:border-zinc-800]="layoutService.isLimitedWidth()"
+  >
+    @if (!sidebarService.isMobile()) {
+      <div
+        class="shrink-0 transition-all duration-300 h-full overflow-hidden"
+        [class.w-64]="sidebarService.open()"
+        [class.w-0]="!sidebarService.open()"
+        [style.--sidebar-width]="sidebarService.open() ? '16rem' : '0rem'"
+      >
+        @defer (on idle) {
+          <app-sidebar class="h-full w-64" />
+        } @placeholder {
+          <div class="w-64 shrink-0 h-full" aria-hidden="true"></div>
+        }
+      </div>
+    } @else {
+      @defer (on idle) {
+        <app-sidebar />
+      }
+    }
+
+    <div class="flex-1 flex flex-col min-w-0 bg-background h-full" role="main">
+      @defer (on idle) {
+        <app-header />
+      } @placeholder {
+        <div class="h-16 border-b bg-background shadow-sm" aria-hidden="true"></div>
+      }
+      <div
+        class="flex-1 overflow-y-auto p-6 bg-gray-100/50 dark:bg-zinc-950/50 text-gray-900 dark:text-gray-100 h-[calc(100vh-4rem)]"
+      >
+        <ng-scrollbar class="flex-1">
+          <div class="w-full">
+            <router-outlet />
+          </div>
+        </ng-scrollbar>
+      </div>
+    </div>
+  </div>
+</div>

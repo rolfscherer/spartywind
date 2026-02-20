@@ -1,0 +1,1142 @@
+{
+  "common": {
+    "header": {
+      "title": "Spartywind – Moderner Angular UI Starter"
+    },
+    "sidebar": {
+      "application": "Anwendung",
+      "home": "Home",
+      "dashboard": "Dashboard",
+      "iotCockpit": "IoT Cockpit",
+      "homeAutomation": "Smart Home",
+      "resourcesManagement": "Ressourcen-Management",
+      "taskList": "Aufgabenliste",
+      "spartanShowcase": "Spartan Showcase",
+      "profile": "Profil",
+      "settings": "Einstellungen",
+      "uiComponents": "UI Komponenten",
+      "themes": "Themen",
+      "color": "Farben",
+      "about": "Über uns",
+      "gettingStarted": "Erste Schritte",
+      "technologies": "Technologien",
+      "angular": "Angular",
+      "angularSsr": "Angular SSR",
+      "tailwind": "Tailwind CSS",
+      "spartanNg": "Spartan NG",
+      "furtherTools": "Weitere Tools",
+      "admin": "Admin",
+      "adminProtected": "Admin (Geschützt)",
+      "userManagement": "Benutzerverwaltung",
+      "serverInfo": "Server-Info",
+      "filesystem": "Dateisystem",
+      "legalNotice": "Impressum",
+      "logout": "Abmelden",
+      "login": "Anmelden"
+    },
+    "settings": {
+      "seo": {
+        "title": "Einstellungen – Spartywind",
+        "description": "Konfigurieren Sie Ihre Präferenzen: Thema, Basis-Palette und Barrierefreiheitsoptionen."
+      }
+    },
+    "home": {
+      "seo": {
+        "title": "Spartywind – Moderner Angular UI Starter",
+        "description": "Erstellen Sie schnelle, barrierefreie Apps mit Angular, Tailwind CSS und spartan/ui. Entdecken Sie Standalone-Komponenten, OnPush-Änderungserkennung und Signale."
+      }
+    },
+    "themes": {
+      "color": {
+        "seo": {
+          "title": "Themen-Farben – Spartywind",
+          "description": "Durchsuchen Sie das Farbsystem der Anwendung und die Tailwind-Palette. Kopieren Sie Klassen für ein schnelleres Design."
+        }
+      }
+    },
+    "dashboard": {
+      "seo": {
+        "title": "Dashboard – Spartywind",
+        "description": "Überwachen Sie wichtige Metriken, verwalten Sie Dienste und überprüfen Sie Aktivitätsprotokolle in der Spartywind-Kommandozentrale."
+      }
+    },
+    "iot": {
+      "seo": {
+        "title": "IoT Cockpit - Intelligente Geräteverwaltung",
+        "description": "Überwachen und steuern Sie Ihre IoT-Geräteflotte in Echtzeit."
+      }
+    },
+    "homeAutomation": {
+      "seo": {
+        "title": "Smart Home - Intelligentes Wohn-Dashboard",
+        "description": "Steuern Sie Ihre Smart-Home-Geräte, Beleuchtung und Sicherheit von einem zentralen Cockpit aus."
+      }
+    },
+    "resources": {
+      "seo": {
+        "title": "Ressourcen-Management - Spartlytic",
+        "description": "Verwalten Sie Personal, Arbeitsplätze und KI-Infrastruktur an einem Ort."
+      }
+    },
+    "tasks": {
+      "seo": {
+        "title": "Aufgabenliste - KI-Forschungszentrum",
+        "description": "Verwalten Sie Aufgaben der KI-Modellforschung, Finetuning und Test-Pipelines."
+      }
+    },
+    "legalNotice": {
+      "seo": {
+        "title": "Impressum & Datenschutz – Spartywind",
+        "description": "Rechtliche Details und Datenschutzbestimmungen für Spartywind. Informationen zur Datenverarbeitung und Website-Inhaberschaft von Rolf Scherer."
+      }
+    },
+    "login": {
+      "seo": {
+        "title": "Anmelden – Spartywind",
+        "description": "Sichere Anmeldung zum Zugriff auf Ihr Spartywind-Konto und Ihr personalisiertes Dashboard."
+      }
+    },
+    "profile": {
+      "seo": {
+        "title": "Benutzerprofil – Spartywind",
+        "description": "Anzeigen und Aktualisieren Ihrer persönlichen Informationen, Kontodetails und Sicherheitseinstellungen."
+      }
+    },
+    "admin": {
+      "userManagement": {
+        "seo": {
+          "title": "Admin – Benutzerverwaltung",
+          "description": "Verwalten Sie Benutzerkonten, Rollen und Sicherheitsüberprüfungen. Erstellen, bearbeiten und prüfen Sie Benutzer."
+        }
+      },
+      "serverInfo": {
+        "seo": {
+          "title": "Admin – Server-Info",
+          "description": "Echtzeit-Infrastrukturmetriken, Laufzeitspezifikationen und Systemzustand auf einen Blick."
+        }
+      },
+      "filesystem": {
+        "seo": {
+          "title": "Admin – Dateisystem",
+          "description": "Durchsuchen, hochladen und verwalten Sie Serverdateien und Assets mit Admin-Workflows."
+        }
+      }
+    },
+    "showcase": {
+      "seo": {
+        "title": "Spartan Showcase - UI-Bibliothek Übersicht",
+        "description": "Entdecken Sie die Kernkomponenten von spartan/ui und verlinken Sie auf die offizielle Dokumentation."
+      }
+    }
+  },
+  "dashboard": {
+    "title": "Spartywind Kommandozentrale",
+    "subtitle": "Elite-Überwachung und Infrastrukturmanagement powered by spartan/ui.",
+    "searchPlaceholder": "Metriken suchen...",
+    "refresh": "Aktualisieren",
+    "deployUpdate": "Update bereitstellen",
+    "tabs": {
+      "overview": "Übersicht",
+      "system": "Systemstatus",
+      "logs": "Protokolle",
+      "infrastructure": "Infrastruktur",
+      "security": "Sicherheit"
+    },
+    "alerts": {
+      "system": {
+        "title": "System-Alert",
+        "desc": "Worker-03 antwortet derzeit nicht in der Region EU-Central. Automatisches Failover wurde eingeleitet."
+      }
+    },
+    "stats": {
+      "monthlyRevenue": "Monatlicher Umsatz",
+      "userBase": "Nutzerbasis",
+      "processedSales": "Verarbeitete Verkäufe",
+      "activeRequests": "Aktive Anfragen",
+      "comparedToLastMonth": "im Vergleich zum Vormonat",
+      "newSignups": "neue Anmeldungen diese Woche",
+      "totalVolume": "Gesamtvolumenanstieg",
+      "latencyImprovement": "Latenzverbesserung"
+    },
+    "transactions": {
+      "title": "Globale Transaktionen",
+      "description": "Echtzeitverarbeitung von Benutzerzahlungen und Abonnements.",
+      "customer": "Kunde",
+      "status": "Status",
+      "amount": "Betrag"
+    },
+    "controlCenter": {
+      "title": "Kontrollzentrum",
+      "description": "Verwalten Sie aktive Dienste und systemweite Schalter.",
+      "maintenanceMode": "Wartungsmodus",
+      "maintenanceModeDesc": "Alle Benutzer auf eine Warteseite umleiten.",
+      "liveAnalytics": "Live-Analytik",
+      "liveAnalyticsDesc": "Echtzeit-Datenstreaming aktivieren.",
+      "quickAccess": "Schnellzugriff",
+      "settings": "Einstellungen",
+      "teams": "Teams"
+    },
+    "resourceAllocation": {
+      "title": "Ressourcenzuweisung",
+      "description": "Detaillierte Nutzung von CPU, Speicher und Festplatte über Instanzen hinweg.",
+      "computeClusters": "Rechencluster",
+      "capacity": "Kapazität",
+      "nodesInfo": "24 aktive Knoten in Region EU-Central.",
+      "ramUtilization": "RAM-Auslastung",
+      "load": "Last",
+      "scalingInfo": "Skalierungsschwelle erreicht. Auto-Skalierung wird vorbereitet...",
+      "storagePool": "Speicherpool",
+      "used": "Verwendet"
+    },
+    "clusterNodes": {
+      "title": "Cluster-Knoten",
+      "description": "Aktueller Status der verteilten System-Worker.",
+      "primary": "Primär",
+      "standby": "Standby",
+      "offline": "Offline",
+      "active": "Aktiv",
+      "critical": "Kritisch",
+      "maintenance": "Wartung"
+    },
+    "activityFeed": {
+      "title": "Aktivitäts-Feed",
+      "description": "Echtzeit-Audit-Logs und Sicherheitsereignisse.",
+      "exportJson": "JSON exportieren",
+      "noLogs": "Keine aktuellen Protokolle gefunden.",
+      "logs": {
+        "deployment": "Neue Bereitstellung erfolgreich (Build #492). Routing auf Canary aktualisiert.",
+        "memory": "Hoher Speicherdruck auf Cluster-Knoten-02 (89% Auslastung). Bereinigung wird ausgelöst.",
+        "security": "Benutzer 'admin_jackson' hat die Sicherheitsrichtlinie aktualisiert: IP-Whitelist aktiviert.",
+        "backup": "Automatisiertes Datenbank-Backup erfolgreich abgeschlossen. Ziel: S3-Stable-01.",
+        "health": "System-Integritätsprüfung: Alle Dienste betriebsbereit.",
+        "ssh": "SSH-Zugriff für developer_04 für Region US-East gewährt."
+      }
+    },
+    "infrastructure": {
+      "title": "Infrastruktur-Übersicht",
+      "description": "Tiefer Einblick in Ihre verteilten Systeme und den Cluster-Status.",
+      "clusters": {
+        "title": "Cluster-Konfiguration",
+        "description": "Verwalten Sie Knoten und regionale Bereitstellungsstrategien.",
+        "region": "Region",
+        "status": "Status",
+        "load": "Last",
+        "euCentral": "EU-Central (Frankfurt)",
+        "usEast": "US-East (N. Virginia)",
+        "euDesc": "Regional redundant mit 3 Verfügbarkeitszonen. Aktuelle Latenz: 12ms.",
+        "usDesc": "Scale-out läuft. Hinzufügen von 4 zusätzlichen Instanzen zur Bewältigung des Spitzenverkehrs."
+      },
+      "services": {
+        "title": "Kern-Dienste",
+        "database": "Datenbank-Cluster",
+        "databaseDesc": "Verwaltetes PostgreSQL mit automatischem Failover.",
+        "cache": "Redis-Cache",
+        "cacheDesc": "In-Memory-Datenspeicher für Hochleistungszugriff.",
+        "api": "API-Gateway",
+        "apiDesc": "Dienst für Traffic-Routing und Ratenbegrenzung."
+      }
+    },
+    "security": {
+      "title": "Sicherheit & Compliance",
+      "description": "Überwachen Sie Sicherheitsbedrohungen und verwalten Sie Zugriffskontrollen.",
+      "posture": {
+        "title": "Sicherheitsstatus",
+        "ssl": {
+          "title": "SSL-Zertifikate",
+          "desc": "Alle Domains sind verschlüsselt."
+        },
+        "mfa": {
+          "title": "Identitätsanbieter",
+          "desc": "MFA für alle Administratoren erzwungen."
+        },
+        "active": "Aktiv",
+        "verified": "Verifiziert"
+      },
+      "threats": {
+        "title": "Aktive Bedrohungen",
+        "none": "Keine aktiven Bedrohungen erkannt. System ist sicher.",
+        "detected": "Potenzielle Bedrohung erkannt: Ungewöhnliche Anmeldeaktivität."
+      },
+      "actions": {
+        "title": "Sicherheitsaktionen",
+        "scan": "Sicherheitsscan ausführen",
+        "audit": "Audit-Bericht erstellen",
+        "firewall": "Strenge Firewall",
+        "firewallDesc": "Erweitertes Paket-Filtering aktivieren."
+      }
+    }
+  },
+  "iot": {
+    "title": "IoT Cockpit",
+    "subtitle": "Echtzeit-Überwachung und Steuerung Ihrer vernetzten Geräteflotte.",
+    "searchPlaceholder": "Geräte suchen...",
+    "refresh": "Aktualisieren",
+    "executeHalt": "HALT ausführen",
+    "lastHour": "seit der letzten Stunde",
+    "normalRange": "Normaler Betriebsbereich",
+    "actionRequired": "Aktion erforderlich in Zone B",
+    "action": "Aktion",
+    "stats": {
+      "activeDevices": "Aktive Geräte",
+      "dataRate": "Durchschn. Datenrate",
+      "powerUsage": "Stromverbrauch",
+      "alerts": "System-Warnungen",
+      "connected": "Verbunden",
+      "kbps": "kb/s",
+      "kwh": "kWh",
+      "critical": "Kritisch"
+    },
+    "devices": {
+      "title": "Geräteflotte",
+      "description": "Verwalten und überwachen Sie einzelne Sensoren und Aktoren.",
+      "name": "Gerätename",
+      "status": "Status",
+      "battery": "Batterie",
+      "lastSeen": "Zuletzt gesehen",
+      "online": "Online",
+      "offline": "Offline",
+      "lowBattery": "Schwache Batterie"
+    },
+    "environment": {
+      "title": "Umgebungssteuerung",
+      "description": "Parameter für Smart-Factory-Zonen anpassen.",
+      "temperature": "Temperatur",
+      "humidity": "Luftfeuchtigkeit",
+      "airQuality": "Luftqualität",
+      "cooling": "Kühlsystem",
+      "ventilation": "Lüftung",
+      "optimal": "Optimal",
+      "warning": "Warnung"
+    },
+    "automation": {
+      "title": "Automatisierungsregeln",
+      "description": "Ereignisgesteuerte Trigger für Ihr IoT-Netzwerk konfigurieren.",
+      "energySaving": "Energiesparmodus",
+      "energySavingDesc": "Licht dimmen und HLK reduzieren, wenn Zonen leer sind.",
+      "nightShift": "Nachtschicht-Optimierung",
+      "nightShiftDesc": "Automatisierte Durchsatzanpassung für Nebenzeiten.",
+      "emergencyStop": "Globaler Not-Aus",
+      "emergencyStopDesc": "Alle aktiven Aktoren sofort stoppen."
+    }
+  },
+  "homeAutomation": {
+    "title": "Smart Home",
+    "subtitle": "Zentralisierte Steuerung Ihrer häuslichen Umgebung und Sicherheit.",
+    "refresh": "Aktualisieren",
+    "systemStatus": {
+      "connected": "System Online"
+    },
+    "stats": {
+      "temperature": "Innentemperatur",
+      "humidity": "Luftfeuchtigkeit",
+      "activeLights": "Aktive Lichter",
+      "security": "Sicherheitsstatus",
+      "target": "Ziel",
+      "optimalRange": "Optimaler Bereich",
+      "energy": "Aktueller Verbrauch"
+    },
+    "tabs": {
+      "lighting": "Beleuchtung",
+      "access": "Zugang & Fenster",
+      "climate": "Klima"
+    },
+    "lighting": {
+      "brightness": "Helligkeit",
+      "colorPicker": "Farbauswahl",
+      "rooms": {
+        "livingRoom": "Wohnzimmer",
+        "diningRoom": "Esszimmer",
+        "kitchen": "Küche",
+        "bedroom": "Schlafzimmer"
+      },
+      "lights": {
+        "livingCeiling": "Wohnzimmer Deckenlicht",
+        "diningTable": "Esstisch",
+        "kitchenStrip": "Küchenzeile",
+        "bedroomNightstand": "Nachttisch Schlafzimmer"
+      }
+    },
+    "access": {
+      "entrances": "Eingänge & Fenster",
+      "entrancesDesc": "Überwachen Sie den Zustand aller Außenzugänge.",
+      "names": {
+        "frontDoor": "Haustür",
+        "garageDoor": "Garagentor",
+        "backYardDoor": "Terrassentür",
+        "kitchenWindow": "Küchenfenster",
+        "livingRoomWindow": "Wohnzimmerfenster"
+      },
+      "open": "Offen",
+      "closed": "Geschlossen",
+      "lock": "Verriegeln",
+      "unlock": "Entriegeln",
+      "unlocked": "Nicht verriegelbar",
+      "activityLog": "Aktivitätsprotokoll",
+      "activityLogDesc": "Kürzliche Sicherheitsereignisse.",
+      "perimeterSecure": "Perimeter Gesichert",
+      "perimeterSecureDesc": "Alle kritischen Sensoren melden einen sicheren Zustand."
+    },
+    "climate": {
+      "hvacTitle": "HVAC Steuerung",
+      "hvacDesc": "Heizung, Lüftung und Klimatisierung anpassen.",
+      "currentTemp": "Aktuelle Temperatur",
+      "target": "Ziel",
+      "fanSpeed": "Lüftergeschwindigkeit",
+      "auto": "Auto",
+      "dehumidifier": "Entfeuchter",
+      "airPurifier": "Luftreiniger",
+      "outdoor": "Außenbereich",
+      "sunny": "Sonnig",
+      "wind": "Wind",
+      "uvIndex": "UV-Index",
+      "outdoorTip": "Gute Zeit, um das Wohnzimmer zu lüften."
+    },
+    "emergency": {
+      "allOff": "Alles Ausschalten",
+      "allOffDesc": "Schaltet alle Lichter und nicht-kritischen Geräte sofort aus.",
+      "execute": "Ausführen"
+    },
+    "security": {
+      "warning": "Warnung",
+      "secure": "Sicher",
+      "openWarning": "Zugänge offen",
+      "allClosed": "Alles geschlossen"
+    },
+    "logs": {
+      "frontDoorUnlocked": "Haustür entriegelt",
+      "backYardDoorOpened": "Terrassentür geöffnet",
+      "kitchenLightsOn": "Küchenlicht eingeschaltet",
+      "hvacEcoMode": "HVAC in Eco-Modus gewechselt"
+    }
+  },
+  "resources": {
+    "title": "Ressourcen-Management",
+    "subtitle": "Zentrale Verwaltung von Personal, Arbeitsplätzen und KI-Infrastruktur.",
+    "searchPlaceholder": "Ressourcen suchen...",
+    "availableToday": "heute verfügbar",
+    "ollamaClusterActive": "Ollama-Cluster aktiv",
+    "vectorStoreSync": "Vektorspeicher synchronisiert",
+    "actions": "Aktionen",
+    "online": "ONLINE",
+    "healthy": "GESUND",
+    "running": "LÄUFT",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "processingDocs": "Verarbeitung von {{count}} neuen Dokumenten",
+    "contextUsage": "Kontextfenster-Nutzung",
+    "currentLoad": "Aktuelle Abfragelast",
+    "queriesPerMin": "Abfragen/Min",
+    "tabs": {
+      "people": "Mitarbeiter",
+      "workspaces": "Arbeitsplätze",
+      "ai": "KI & Compute"
+    },
+    "people": {
+      "title": "Personalübersicht",
+      "description": "Verfügbarkeit und Teamzuordnung der Mitarbeiter.",
+      "name": "Name",
+      "role": "Rolle",
+      "status": "Status",
+      "available": "Verfügbar",
+      "busy": "Beschäftigt",
+      "out": "Abwesend"
+    },
+    "workspaces": {
+      "title": "Arbeitsplatz-Belegung",
+      "description": "Echtzeit-Status der Büroflächen und Desk-Sharing.",
+      "desk": "Arbeitsplatz",
+      "occupant": "Nutzer",
+      "equipment": "Ausstattung",
+      "standard": "Standard",
+      "executive": "Executive",
+      "creative": "Kreativ-Studio",
+      "occupied": "Belegt",
+      "free": "Frei",
+      "readyForBooking": "Bereit zur Buchung"
+    },
+    "ai": {
+      "title": "KI-Infrastruktur (Ollama)",
+      "description": "Überwachung lokaler LLM-Instanzen und RAG-Pipelines.",
+      "model": "Modell",
+      "version": "Version",
+      "load": "Auslastung",
+      "memory": "VRAM Nutzung",
+      "ragStatus": "RAG-Status",
+      "indexing": "Indizierung läuft",
+      "active": "Aktiv",
+      "idle": "Bereit"
+    },
+    "stats": {
+      "totalPeople": "Mitarbeiter Gesamt",
+      "deskUsage": "Schreibtisch-Belegung",
+      "aiPower": "KI-Rechenleistung",
+      "ragDocs": "RAG Dokumente"
+    }
+  },
+  "tasks": {
+    "title": "Aufgabenliste",
+    "subtitle": "Verwaltung von Forschungsaufgaben und Modelloptimierung.",
+    "searchPlaceholder": "Aufgaben suchen...",
+    "newTask": "Neue Aufgabe",
+    "totalActive": "Gesamt Aktiv",
+    "highPriority": "Hohe Priorität",
+    "completedToday": "Heute abgeschlossen",
+    "researchFocus": "Forschungsfokus",
+    "actions": "Aktionen",
+    "noTasksToday": "Heute noch keine Aufgaben abgeschlossen",
+    "noTasksDesc": "Abgeschlossene Aufgaben werden hier für Audits und Berichte angezeigt.",
+    "id": "ID",
+    "tabs": {
+      "active": "Aktive Aufgaben",
+      "completed": "Abgeschlossen",
+      "backlog": "Backlog"
+    },
+    "table": {
+      "task": "Aufgabe",
+      "project": "Projekt",
+      "priority": "Priorität",
+      "status": "Status",
+      "assignee": "Zuständig"
+    },
+    "status": {
+      "todo": "Zu erledigen",
+      "inProgress": "In Arbeit",
+      "testing": "Tests",
+      "done": "Erledigt"
+    },
+    "priority": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "urgent": "Dringend"
+    },
+    "projects": {
+      "finetuning": "LLM Feintuning",
+      "ollama": "Ollama Tests",
+      "rag": "RAG Optimierung",
+      "datasets": "Datensatz-Vorbereitung"
+    }
+  },
+  "admin": {
+    "userManagement": {
+      "seo": {
+        "title": "Admin • Benutzerverwaltung",
+        "description": "Benutzer, Rollen, Zugriffsrechte und Sicherheits-Audits verwalten."
+      }
+    },
+    "serverInfo": {
+      "seo": {
+        "title": "Admin • Server-Informationen",
+        "description": "Live-Systemmetriken: CPU, Arbeitsspeicher, Speicher, Temperatur, Netzwerk und Laufzeitumgebung."
+      }
+    },
+    "filesystem": {
+      "seo": {
+        "title": "Admin • Dateisystem",
+        "description": "Verzeichnisse durchsuchen, Dateien hochladen sowie Kapazität und Zustand der Volumes prüfen."
+      }
+    },
+    "userManagement": {
+      "title": "Benutzerverwaltung",
+      "subtitle": "Verwalten Sie Benutzerzugriffe, Rollen und Sicherheits-Audit-Protokolle.",
+      "accessUnlocked": "Vollständiger Admin-Zugriff entsperrt",
+      "readOnlyAccess": "Schreibgeschützter Zugriff",
+      "addUser": "Neuen Benutzer hinzufügen",
+      "tabs": {
+        "directory": "Benutzerverzeichnis",
+        "roles": "Rollen & Berechtigungen",
+        "audit": "Sicherheits-Audit"
+      },
+      "directory": {
+        "searchPlaceholder": "Suche nach Name oder E-Mail...",
+        "totalUsers": "Benutzer Gesamt",
+        "table": {
+          "user": "Benutzer",
+          "role": "Rolle",
+          "status": "Status",
+          "lastLogin": "Letzter Login",
+          "actions": "Aktionen"
+        }
+      },
+      "roles": {
+        "admin": {
+          "title": "Admin",
+          "desc": "Vollständiger Systemzugriff und Sicherheitskontrollen.",
+          "userManagement": "Benutzerverwaltung",
+          "serverConfig": "Serverkonfiguration",
+          "billingAccess": "Abrechnungszugriff"
+        },
+        "editor": {
+          "title": "Editor",
+          "desc": "Kann Inhalte und öffentliche Assets verwalten.",
+          "contentEditing": "Inhaltsbearbeitung",
+          "fileUploads": "Datei-Uploads",
+          "securityManagement": "Sicherheitsmanagement"
+        },
+        "usersCount": "Benutzer"
+      },
+      "audit": {
+        "title": "Globaler Sicherheits-Feed",
+        "desc": "Live-Überwachung von Authentifizierungs- und Privilegienereignissen.",
+        "events": {
+          "loginSuccess": "Erfolgreicher Login",
+          "passwordResetFailed": "Passwort-Reset-Anfrage fehlgeschlagen",
+          "roleChanged": "Rolle geändert",
+          "movedTo": "gewechselt zu"
+        },
+        "time": {
+          "minutesAgo": "Minuten her",
+          "hourAgo": "Stunde her"
+        },
+        "meta": {
+          "location": "Standort",
+          "blocked": "Blockiert",
+          "by": "Von"
+        }
+      }
+    },
+    "serverInfo": {
+      "title": "Server-Umgebung",
+      "subtitle": "Echtzeit-Infrastrukturmetriken und Laufzeitspezifikationen.",
+      "systemOnline": "SYSTEM ONLINE",
+      "tabs": {
+        "hardware": "Hardware",
+        "network": "Netzwerk",
+        "runtime": "Laufzeit"
+      },
+      "hardware": {
+        "cpuLoad": "CPU-Kernlast",
+        "memoryBuffer": "Speicherpuffer",
+        "systemTemp": "Systemtemperatur",
+        "optimalRange": "Optimaler Betriebsbereich",
+        "ioOps": "E/A-Operationen",
+        "driveHealth": "NVMe-Laufwerkszustand",
+        "resourceDist": {
+          "title": "Ressourcenverteilung",
+          "desc": "Detaillierte Aufschlüsselung der Cluster-Ressourcenzuweisung.",
+          "powerUsage": "Stromverbrauch",
+          "dbCache": "Datenbank-Cache",
+          "hitRate": "Trefferquote"
+        },
+        "specs": {
+          "title": "System-Hardware-Spezifikationen",
+          "model": "Modell",
+          "cores": "Kerne",
+          "architecture": "Architektur",
+          "uptime": "Laufzeit"
+        }
+      },
+      "network": {
+        "table": {
+          "interface": "Schnittstelle",
+          "ipv4": "IPv4-Adresse",
+          "status": "Status",
+          "bandwidth": "Bandbreite",
+          "usage": "Nutzung"
+        },
+        "active": "Aktiv",
+        "local": "Lokal",
+        "bridge": "Brücke",
+        "geo": {
+          "title": "Geolocation",
+          "datacenter": "Rechenzentrum",
+          "location": "Standort",
+          "isp": "ISP"
+        },
+        "latency": {
+          "title": "Latenz-Metriken"
+        }
+      },
+      "runtime": {
+        "software": {
+          "title": "Software-Umgebung",
+          "desc": "Aktuelle Versionen und Laufzeitkonfigurationen.",
+          "angular": "Angular-Version",
+          "node": "Node.js-Laufzeit",
+          "os": "Betriebssystem"
+        },
+        "microservices": {
+          "title": "Aktive Microservices",
+          "active": "AKTIV"
+        }
+      }
+    },
+    "filesystem": {
+      "title": "Dateisystem-Manager",
+      "subtitle": "Verwalten Sie Ihre Cloud-Assets und den Serverspeicher mit Leichtigkeit.",
+      "actions": {
+        "upload": "Hochladen",
+        "newFolder": "Neuer Ordner",
+        "download": "Herunterladen",
+        "details": "Details",
+        "delete": "Löschen"
+      },
+      "tabs": {
+        "explorer": "Explorer",
+        "uploads": "Uploads",
+        "health": "Zustand"
+      },
+      "explorer": {
+        "filterPlaceholder": "Dateien filtern...",
+        "location": "Standort",
+        "table": {
+          "name": "Name",
+          "type": "Typ",
+          "size": "Größe",
+          "modified": "Geändert",
+          "actions": "Aktionen"
+        }
+      },
+      "uploads": {
+        "active": {
+          "title": "Aktive Uploads",
+          "desc": "Dateien, die derzeit mit dem Speicher-Cluster synchronisiert werden.",
+          "target": "Ziel",
+          "waiting": "Warten auf weitere Chunks..."
+        },
+        "history": {
+          "title": "Letzte Aktivitäten",
+          "desc": "Neueste Dateioperationen und Synchronisierungsereignisse.",
+          "uploadedBy": "Hochgeladen von",
+          "createdFolder": "Ordner erstellt",
+          "deleted": "Gelöscht",
+          "adminAction": "Admin-Aktion",
+          "systemCleanup": "Systembereinigung",
+          "ago": "her",
+          "hours": "Stunden",
+          "day": "Tag"
+        }
+      },
+      "health": {
+        "capacity": "Gesamtkapazität",
+        "used": "Belegter Speicher",
+        "remaining": "Verbleibend",
+        "reached": "der Gesamtkapazität erreicht",
+        "exhaustion": "Geschätzte Erschöpfung",
+        "months": "Monate",
+        "distribution": {
+          "title": "Volumen-Verteilung",
+          "desc": "Visuelle Aufschlüsselung der Speichernutzung über verschiedene Mount-Points.",
+          "warning": "Warnung: Speicherplatz kritisch. Bereinigung empfohlen."
+        }
+      }
+    }
+  },
+  "showcase": {
+    "title": "Spartan UI Showcase",
+    "subtitle": "Entdecke die wichtigsten Bausteine für deine Angular‑Anwendungen und springe direkt zur offiziellen Dokumentation.",
+    "categories": {
+      "fundamentals": "Grundlegende Komponenten",
+      "complex": "Komplex & Interaktiv"
+    },
+    "components": {
+      "button": {
+        "desc": "Zentrales Interaktionselement mit Varianten und Größen."
+      },
+      "badge": {
+        "desc": "Visuelle Indikatoren für Status, Anzahl oder Kategorien."
+      },
+      "card": {
+        "desc": "Vielseitiger Container zum Gruppieren von Inhalten."
+      },
+      "input": {
+        "desc": "Primärer Weg, um Texteingaben der Nutzer zu erfassen."
+      },
+      "label": {
+        "desc": "Zugängliche Beschriftungen für Formularelemente."
+      },
+      "separator": {
+        "desc": "Visuelle Trennung von Inhaltsbereichen."
+      },
+      "accordion": {
+        "desc": "Auf- und zuklappbare Bereiche zur Platzersparnis."
+      },
+      "tabs": {
+        "desc": "Organisiere Inhalte in verschiedene Ansichten."
+      },
+      "table": {
+        "desc": "Strukturierte Darstellung in Zeilen und Spalten."
+      },
+      "scroll-area": {
+        "desc": "Individuelle Scrollleisten für konsistentes Styling."
+      },
+      "progress": {
+        "desc": "Fortschrittsanzeige oder Wertindikator."
+      },
+      "switch": {
+        "desc": "Toggle‑Schalter für binäre Zustände."
+      }
+    },
+    "cta": {
+      "title": "Baue deine eigene Bibliothek",
+      "description": "spartan/ui ist die perfekte Basis. Nutze die Komponenten als Primitives und style sie passend zu deiner Marke."
+    },
+    "custom": {
+      "title": "Benutzerdefinierte Funktionen",
+      "subtitle": "Praxisbeispiele für die Kombination von spartan/ui‑Komponenten in komplexen Dashboards.",
+      "iot": {
+        "title": "IoT Cockpit",
+        "desc": "Überwachung und Steuerung vernetzter Geräteflotten."
+      },
+      "home": {
+        "title": "Smart Home",
+        "desc": "Zentralisiertes Dashboard für die Heimautomatisierung."
+      },
+      "resources": {
+        "title": "Ressourcen-Management",
+        "desc": "Personal, Arbeitsplätze und KI-Infrastruktur."
+      },
+      "tasks": {
+        "title": "Aufgabenliste",
+        "desc": "Verwaltung von Forschungs- und Entwicklungsaufgaben."
+      },
+      "explore": "Funktion erkunden",
+      "usedIn": "Verwendet in:",
+      "viewExample": "Beispiel ansehen"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "Personalisieren Sie Ihren Arbeitsbereich und entdecken Sie, wie Themen die UI-Komponenten beeinflussen.",
+    "themeColor": "Themenfarbe",
+    "themeColorDesc": "Wählen Sie die Primärfarbe für Ihre Anwendung.",
+    "basePalette": "Basis-Palette",
+    "basePaletteDesc": "Wählen Sie die Grauskala für Ihre Anwendung.",
+    "livePreview": "Live-Vorschau",
+    "previewDesc": "Änderungen werden sofort auf alle Komponenten angewendet, die semantische Klassen verwenden.",
+    "themeableComponents": "Themenfähige Komponenten",
+    "themeableDesc": "Beispiel dafür, wie die gewählte Palette UI-Elemente beeinflusst.",
+    "buttons": "Buttons",
+    "primaryAction": "Primäraktion",
+    "secondary": "Sekundär",
+    "outline": "Outline",
+    "ghost": "Ghost",
+    "badges": "Badges",
+    "default": "Standard",
+    "custom": "Benutzerdefiniert",
+    "plasma": "Plasma",
+    "interactive": "Interaktive Elemente",
+    "notifications": "Benachrichtigungen aktivieren",
+    "styleVerification": "Stil-Verifizierung",
+    "styleVerificationDesc": "Dieser Alert verwendet semantische Klassen, um mit Ihren Einstellungen synchron zu bleiben."
+  },
+  "about": {
+    "gettingStarted": {
+      "title": "Erste Schritte",
+      "subtitle": "Schritt-für-Schritt-Anleitung für eine moderne Angular-Umgebung mit Tailwind CSS und Spartan UI.",
+      "step1": {
+        "title": "Schritt 1: Angular CLI installieren",
+        "badge": "Node.js erforderlich",
+        "desc": "Installieren Sie die Angular Command Line Interface (CLI) global auf Ihrem System.",
+        "note": "Stellen Sie sicher, dass Sie eine aktuelle Version von",
+        "noteSuffix": "(LTS empfohlen) installiert haben."
+      },
+      "step2": {
+        "title": "Schritt 2: Neues Angular-Projekt erstellen",
+        "desc": "Initialisieren Sie Ihre Anwendung mit der CLI. Dadurch werden Workspace und Projektdateien angelegt.",
+        "tip": "Folgen Sie den Eingabeaufforderungen. Wir empfehlen, SSR (Server Side Rendering) zu aktivieren – für bessere Performance und SEO."
+      },
+      "step3": {
+        "title": "Schritt 3: Tailwind CSS hinzufügen",
+        "desc": "Tailwind CSS ist die primäre Styling-Engine von Spartan UI.",
+        "tailwindOfficial": "Offizieller Tailwind‑Leitfaden",
+        "angularGuide": "Angular.dev Tailwind Leitfaden"
+      },
+      "step4": {
+        "title": "Schritt 4: Spartan UI installieren",
+        "desc": "Fügen Sie Ihrem Projekt die Leistungsfähigkeit von Spartan UI über die offizielle CLI hinzu.",
+        "cliInstall": "1. Spartan CLI installieren (Dev‑Abhängigkeit):",
+        "init": "2. Spartan im Projekt initialisieren:",
+        "nxNote": "(Hinweis: Verwenden Sie 'npx nx g @spartan-ng/cli:init', wenn Sie ein Nx Workspace nutzen)",
+        "addUi": "3. UI‑Komponenten nach Bedarf hinzufügen:",
+        "cliPrompt": "Die CLI fragt die gewünschten Komponenten ab. Jede Komponente umfasst:",
+        "brain": "Brain‑Primitiv:",
+        "brainDesc": "Headless‑Logik (in node_modules installiert)",
+        "helm": "Helm‑Styles:",
+        "helmDesc": "Visuelles Styling (in Ihr Projekt kopiert)",
+        "deps": "Alle notwendigen Abhängigkeiten werden automatisch verwaltet",
+        "explore": "Weitere Dokumentation und interaktive Beispiele finden Sie hier",
+        "spartanSite": "spartan.ng"
+      },
+      "footer": "Erstellt mit Angular, Tailwind CSS und Leidenschaft."
+    },
+    "angular": {
+      "title": "Angular",
+      "subtitle": "Die Plattform für moderne Webentwickler zum Erstellen von mobilen und Desktop-Webanwendungen.",
+      "history": {
+        "title": "Eine kurze Geschichte",
+        "p1": "Angulars Reise begann 2010 mit <strong>AngularJS</strong>, einem Framework, das die Frontend-Entwicklung durch die Einführung von bidirektionaler Datenbindung und Dependency Injection revolutionierte. Da sich das Web jedoch weiterentwickelte, stieg auch der Bedarf an einer performanteren und skalierbareren Lösung.",
+        "p2": "Im Jahr 2016 veröffentlichte Google <strong>Angular (v2+)</strong>, ein komplettes Rewrite in TypeScript. Es führte eine komponentenbasierte Architektur, Ahead-of-Time (AOT) Kompilierung und eine leistungsstarke CLI ein und setzte damit den Standard für Webanwendungen auf Enterprise-Niveau."
+      },
+      "concepts": {
+        "title": "Kernkonzepte",
+        "component": "<strong>Komponentenbasierte Architektur:</strong> Bausteine der Benutzeroberfläche, die Wiederverwendbarkeit und Wartbarkeit fördern.",
+        "di": "<strong>Dependency Injection (DI):</strong> Ein leistungsstarkes Entwurfsmuster zur Verwaltung von Abhängigkeiten und zur Verbesserung der Testbarkeit.",
+        "signals": "<strong>Signals:</strong> Ein reaktives Primitiv zur Verwaltung von Zuständen mit feingranularen Aktualisierungen, eingeführt in neueren Versionen.",
+        "rxjs": "<strong>RxJS:</strong> Eine Bibliothek für reaktive Programmierung mit Observables, unverzichtbar für die Handhabung asynchroner Datenströme."
+      },
+      "why": {
+        "title": "Warum Angular wählen?",
+        "description": "Angular ist die erste Wahl für <strong>große Unternehmensanwendungen</strong>, bei denen Wartbarkeit, strenge Typisierung und eine standardisierte Struktur entscheidend sind. Es glänzt bei komplexen Dashboards, Bankensystemen und Progressive Web Apps (PWAs)."
+      },
+      "actions": {
+        "website": "Offizielle Website besuchen",
+        "github": "GitHub"
+      }
+    },
+    "ssr": {
+      "title": "Angular SSR & SSG",
+      "subtitle": "Blitzschnelle Performance und SEO-freundliche Inhalte.",
+      "what": {
+        "title": "Server-Side Rendering (SSR)",
+        "p1": "Traditionell sind Angular-Anwendungen Single Page Applications (SPAs), die vollständig im Browser gerendert werden (Client-Side Rendering). Bei <strong>SSR</strong> wird die Anwendung auf dem Server gerendert und eine vollständig ausgefüllte HTML-Seite an den Client gesendet.",
+        "p2": "Dies führt zu einem deutlich schnelleren <strong>First Contentful Paint (FCP)</strong> und stellt sicher, dass Suchmaschinen-Crawler und Social-Media-Bots Ihre Inhalte problemlos indexieren können."
+      },
+      "hydration": {
+        "title": "Nicht-destruktive Hydrierung",
+        "description": "Moderne Angular-Versionen bieten <strong>nicht-destruktive Hydrierung</strong>. Anstatt den DOM beim Laden von JavaScript zu zerstören und neu zu rendern, \"weckt\" Angular das vorhandene statische HTML auf und fügt Event-Listener und Zustände ohne visuelles Flackern hinzu. Dies sorgt für eine nahtlose Benutzererfahrung."
+      },
+      "ssg": {
+        "title": "Static Site Generation (SSG)",
+        "description": "Für Inhalte, die sich nicht oft ändern (wie diese Dokumentationsseite), kann Angular <strong>SSG</strong> verwenden, um Seiten zur Build-Zeit vorzurendern. Diese statischen Dateien können von einem CDN bereitgestellt werden und bieten die bestmögliche Performance und Sicherheit."
+      },
+      "actions": {
+        "learnMore": "Mehr über SSR erfahren",
+        "github": "GitHub"
+      }
+    },
+    "spartan": {
+      "title": "Spartan NG",
+      "subtitle": "Hochmoderne UI-Primitive und Komponenten für Angular, inspiriert von shadcn/ui.",
+      "philosophy": {
+        "title": "Das Beste aus beiden Welten",
+        "p1": "<strong>spartan/ui</strong> kombiniert die Power von Angular mit der Flexibilität von Tailwind CSS. Es folgt der \"Headless UI\"-Philosophie und bietet ungestylte, barrierefreie Primitive (<strong>Brain</strong>), die die komplexe Logik und ARIA-Attribute handhaben.",
+        "p2": "Darüber hinaus bietet es <strong>Helm</strong>, eine Sammlung vor-gestylter Komponenten, die Sie in Ihr Projekt kopieren können. Dies gibt Ihnen die volle Kontrolle über den Code und das Styling, im Gegensatz zu herkömmlichen Komponentenbibliotheken, die Sie an ihr Designsystem binden."
+      },
+      "a11y": {
+        "title": "Barrierefreiheit zuerst",
+        "description": "Das Erstellen barrierefreier UI-Komponenten ist schwierig. Spartan kümmert sich standardmäßig um Tastaturnavigation, Fokusmanagement und Screenreader-Unterstützung, damit Ihre Anwendung für jeden nutzbar ist."
+      },
+      "community": {
+        "title": "Community-getrieben",
+        "description": "Spartan ist ein Open-Source-Projekt, das von einer leidenschaftlichen Gemeinschaft von Angular-Entwicklern vorangetrieben wird. Es bringt die beliebte <strong>shadcn/ui</strong>-Ästhetik in das Angular-Ökosystem und fördert eine moderne und konsistente Designsprache."
+      },
+      "actions": {
+        "website": "Offizielle Website besuchen",
+        "github": "GitHub"
+      }
+    },
+    "tailwind": {
+      "title": "Tailwind CSS",
+      "subtitle": "Ein Utility-First-CSS-Framework für den schnellen Aufbau benutzerdefinierter Oberflächen.",
+      "philosophy": {
+        "title": "Der Utility-First-Workflow",
+        "p1": "Tailwind CSS verfolgt einen anderen Ansatz als traditionelle Frameworks wie Bootstrap. Anstelle von vordefinierten Komponenten bietet es Low-Level-Hilfsklassen wie <code class=\"bg-muted px-1 rounded\">flex</code>, <code class=\"bg-muted px-1 rounded\">pt-4</code> und <code class=\"bg-muted px-1 rounded\">text-center</code>.",
+        "p2": "Dies ermöglicht es Ihnen, völlig individuelle Designs zu erstellen, ohne jemals Ihr HTML zu verlassen. Es macht das Erfinden von Klassennamen überflüssig, reduziert die Größe des CSS-Bundles und erhöht die Wartbarkeit Ihrer Codebasis."
+      },
+      "jit": {
+        "title": "Just-In-Time (JIT) Engine",
+        "description": "Die JIT-Engine von Tailwind generiert Ihre Stile on-demand, während Sie Ihre Templates verfassen. Das bedeutet, dass Ihre CSS-Builds blitzschnell und in Entwicklung und Produktion identisch sind. Sie ermöglicht auch beliebige Werte wie <code class=\"bg-muted px-1 rounded\">w-[17px]</code>."
+      },
+      "industry": {
+        "title": "Branchenakzeptanz",
+        "description": "Tailwind CSS wird von Branchenführern wie <strong>OpenAI</strong>, <strong>Shopify</strong> und <strong>Netflix</strong> verwendet. Es hat sich aufgrund seiner Flexibilität und der positiven Developer Experience zum De-facto-Standard für die moderne Webentwicklung entwickelt."
+      },
+      "actions": {
+        "website": "Offizielle Website besuchen",
+        "github": "GitHub"
+      }
+    },
+    "furtherTools": {
+      "title": "Weitere Tools",
+      "subtitle": "Eine kurze Einführung in drei wesentliche Tools, die diese Codebasis konsistent, lesbar und schnell halten.",
+      "eslint": {
+        "title": "ESLint",
+        "description": "Erweiterbarer Linter für JavaScript/TypeScript, um Probleme frühzeitig zu erkennen und Codestandards durchzusetzen.",
+        "point1": "Erweiterbare Regeln und Konfigurationen",
+        "point2": "Hervorragende TypeScript-Unterstützung via typescript-eslint",
+        "point3": "Editor- und CI-Integration",
+        "website": "Website",
+        "github": "GitHub"
+      },
+      "prettier": {
+        "title": "Prettier",
+        "description": "Meinungsstarker Code-Formatierer, der Ihren Codestil über das gesamte Projekt hinweg konsistent hält.",
+        "point1": "Zero-Config-Defaults mit sinnvollen Optionen",
+        "point2": "Funktioniert mit HTML, CSS, JSON, Markdown und mehr",
+        "point3": "Nahtlose Editor-Integration",
+        "website": "Website",
+        "github": "GitHub"
+      },
+      "vite": {
+        "title": "Vite",
+        "description": "Frontend-Tooling der nächsten Generation mit einem extrem schnellen Dev-Server und optimierten Builds.",
+        "point1": "Blitzschnelles HMR und Starten",
+        "point2": "ESBuild + Rollup unter der Haube",
+        "point3": "Reichhaltiges Plugin-Ökosystem",
+        "website": "Website",
+        "github": "GitHub"
+      }
+    }
+  },
+  "home": {
+    "seo": {
+      "title": "Spartywind • Home",
+      "description": "Willkommen bei Spartywind, einem modernen Angular UI Starter auf Basis von spartan/ui und Tailwind CSS."
+    },
+    "hero": {
+      "title": "Spartywind",
+      "subtitle": "– Moderne Angular UI",
+      "description": "Erstellen Sie schnelle, barrierefreie und visuell konsistente Apps mit Angular, Tailwind CSS und spartan/ui. Dieser Starter integriert Standalone-Komponenten, OnPush-Erkennung und Signals in eine leistungsstarke Architektur.",
+      "demoNote": {
+        "intro": "Dies ist eine Demo‑Website für spartan/ui.",
+        "code": " Der Quellcode ist in diesem Repository gespeichert:"
+      }
+    },
+    "architecture": {
+      "title": "Architektur auf einen Blick",
+      "description": "Sauberes Routing, Feature-Isolation und skalierbare Design-Tokens.",
+      "points": {
+        "standalone": "Standalone-Komponenten als Standard – kein NgModules-Overhead.",
+        "onPush": "OnPush-Änderungserkennung für vorhersagbare Leistung.",
+        "signals": "Signals für lokalen Zustand und berechnete abgeleitete Werte.",
+        "ssr": "SSR-freundlich: UI behandelt Browser-only APIs sicher."
+      }
+    },
+    "uiBlocks": {
+      "title": "UI-Bausteine",
+      "description": "Erstellen Sie Schnittstellen mit barrierefreien, thematisierbaren Primitiven.",
+      "intro": "Der spartan/ui-Stack kombiniert Brain (Logik) mit Helm (Styling). Sie erhalten über 50 robuste Komponenten, die über Tailwind gestylt sind.",
+      "points": {
+        "directives": "Verwenden Sie Hlm*-Direktiven für semantisches Styling.",
+        "controlFlow": "Nutzen Sie @for / @if Kontrollfluss.",
+        "patterns": "Moderne input() & output() Muster."
+      }
+    },
+    "technologies": {
+      "title": "Technologien & Konventionen",
+      "description": "Was dieses Projekt antreibt und wie man es effektiv nutzt.",
+      "angular": {
+        "title": "Angular (v20+)",
+        "description": "Moderne Primitive, typisierte Formulare und Standalone-Architektur. Wir bevorzugen strenge Typisierung und OnPush für Skalierbarkeit."
+      },
+      "tailwind": {
+        "title": "Tailwind CSS",
+        "description": "Utility-First-Styling mit Design-Tokens. Varianten (Erfolg/Fehler) werden über semantische Utility-Klassen ausgedrückt."
+      },
+      "spartan": {
+        "title": "spartan/ui",
+        "description": "Barrierefreies Verhalten von Brain, leichtgewichtiges Styling von Helm. Perfekte Balance zwischen Kontrolle und Geschwindigkeit."
+      },
+      "dx": {
+        "title": "DX & Leistung",
+        "description": "Lint-Regeln erzwingen Barrierefreiheit (AXE/WCAG AA). Lazy Routing und SSR-sichere Guards halten Builds stabil."
+      }
+    },
+    "cta": {
+      "title": "Loslegen",
+      "description": "Bereit zum Erkunden? Durchsuchen Sie Komponenten oder prüfen Sie das Dashboard.",
+      "browse": "UI durchsuchen",
+      "cockpit": "Dashboard öffnen"
+    }
+  },
+  "themes": {
+    "color": {
+      "title": "Themen-Farben",
+      "description": "Semantische Farben, die im Anwendungsthema definiert sind. Diese ändern sich automatisch im Hell-/Dunkelmodus.",
+      "tailwindTitle": "Tailwind Farbalpalette",
+      "tailwindDesc": "Die Standard Tailwind CSS Farbpalette.",
+      "themeColors": {
+        "Background": "Hintergrund",
+        "Foreground": "Vordergrund",
+        "Card": "Karte",
+        "Popover": "Popover",
+        "Primary": "Primär",
+        "Secondary": "Sekundär",
+        "Muted": "Gedeckt",
+        "Accent": "Akzent",
+        "Destructive": "Destruktiv",
+        "Border": "Rahmen",
+        "Input": "Eingabe",
+        "Ring": "Ring"
+      }
+    }
+  },
+  "legalNotice": {
+    "title": "Impressum",
+    "description": "Transparenz und Rechtskonformität sind uns wichtig. Hier finden Sie alle erforderlichen Informationen über den Website-Betreiber.",
+    "operator": {
+      "title": "Website-Betreiber",
+      "desc": "Verantwortlich für den Inhalt dieser Seite.",
+      "role": "Inhaber & Entwickler",
+      "address": "Adresse",
+      "switzerland": "Schweiz"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "desc": "Wir sind hier, um Ihre Fragen zu beantworten.",
+      "emailLabel": "E-Mail-Adresse",
+      "sendMessage": "Nachricht senden"
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "p1": "Beim Zugriff auf diese Website werden automatisch Informationen allgemeiner Natur (Logfiles) erfasst, wie z.B. die IP-Adresse oder das Datum des Zugriffs. Diese Daten werden ausschließlich für den Betrieb und die Sicherheit der Website auf einem Server der <strong>Hetzner Online GmbH</strong> in Deutschland verarbeitet.",
+      "p2": "Es werden keine Cookies verwendet und es werden keine Daten an Drittanbieter übertragen."
+    },
+    "disclaimer": {
+      "title": "Haftungsausschluss",
+      "p1": "Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß den allgemeinen Gesetzen für eigene Inhalte auf diesen Seiten verantwortlich.",
+      "p2": "Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich."
+    }
+  },
+  "login": {
+    "title": "Willkommen zurück!",
+    "subtitle": "Geben Sie Ihre Zugangsdaten ein, um auf Ihr Konto zuzugreifen.",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "emailHint": "Hinweis: 'admin@mail.com' oder 'user@mail.com'",
+    "passwordHint": "Hinweis: 'password123'",
+    "keepLoggedIn": "Angemeldet bleiben",
+    "submit": "Anmelden",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort ausblenden",
+    "errors": {
+      "required": "E-Mail und Passwort sind erforderlich.",
+      "invalid": "Ungültige Zugangsdaten. Bitte versuchen Sie es erneut."
+    }
+  },
+  "profile": {
+    "title": "Benutzerprofil",
+    "personalInfo": {
+      "title": "Persönliche Informationen",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail",
+      "edit": "Bearbeiten",
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern",
+      "roles": "Rollen",
+      "loading": "Profilinformationen werden geladen...",
+      "success": "Profil erfolgreich aktualisiert",
+      "error": "Profil konnte nicht aktualisiert werden",
+      "loadError": "Profilinformationen konnten nicht geladen werden"
+    },
+    "security": {
+      "title": "Sicherheit",
+      "desc": "Aktualisieren Sie Ihr Passwort, um Ihr Konto sicher zu halten.",
+      "currentPassword": "Aktuelles Passwort",
+      "newPassword": "Neues Passwort",
+      "confirmPassword": "Neues Passwort bestätigen",
+      "mismatch": "Passwörter stimmen nicht überein.",
+      "update": "Passwort aktualisieren",
+      "success": "Passwort erfolgreich aktualisiert",
+      "error": "Passwort konnte nicht aktualisiert werden"
+    },
+    "session": {
+      "title": "Sitzungsinformationen",
+      "desc": "Technische Details zu Ihrer aktuellen JWT-Sitzung.",
+      "iat": "Ausgestellt am (iat)",
+      "exp": "Läuft ab am (exp)",
+      "rawRoles": "Rohdaten Rollen (JWT)"
+    }
+  }
+}
