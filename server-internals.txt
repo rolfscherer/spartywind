@@ -92,3 +92,17 @@ pm2 restart spartywind
 
 
 
+# nginx
+nano /etc/nginx/sites-available/spartywind.com
+sudo nginx -t
+sudo systemctl reload nginx
+
+cd /root/dev/spartywind
+npm ci
+npm audit fix
+npm run build
+
+cd /root/dev/spartywind/server
+npm ci
+npm audit fix
+npm run build
