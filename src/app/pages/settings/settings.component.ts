@@ -205,6 +205,7 @@ export class SettingsComponent {
       this.seo.updateMeta({
         title: this.transloco.translate('common.settings.seo.title'),
         description: this.transloco.translate('common.settings.seo.description'),
+        index: false,
       });
     });
   }

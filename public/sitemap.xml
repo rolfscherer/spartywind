@@ -71,37 +71,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://spartywind.com/de/login</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/en/login</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/de/profile</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/en/profile</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/de/settings</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/en/settings</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
   <!-- Themes Routes (localized) -->
   <url>
     <loc>https://spartywind.com/de/themes/color</loc>
@@ -176,38 +145,6 @@
     <priority>0.6</priority>
   </url>
 
-  <!-- Admin Routes (localized) -->
-  <url>
-    <loc>https://spartywind.com/de/admin/user-management</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/en/admin/user-management</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/de/admin/server-info</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/en/admin/server-info</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/de/admin/filesystem</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://spartywind.com/en/admin/filesystem</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
   <!-- Legal Notice (localized) -->
   <url>
     <loc>https://spartywind.com/de/legal-notice</loc>
@@ -220,117 +157,10 @@
     <priority>0.3</priority>
   </url>
 
-  <!-- UI Components Routes (localized) -->
-  <url><loc>https://spartywind.com/de/ui/accordion</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/accordion</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/alert</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/alert</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/alert-dialog</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/alert-dialog</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/aspect-ratio</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/aspect-ratio</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/autocomplete</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/autocomplete</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/avatar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/avatar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/badge</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/badge</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/breadcrumb</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/breadcrumb</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/button</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/button</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/button-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/button-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/calendar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/calendar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/card</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/card</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/carousel</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/carousel</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/checkbox</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/checkbox</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/collapsible</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/collapsible</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/combobox</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/combobox</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/command</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/command</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/context-menu</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/context-menu</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/data-table</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/data-table</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/date-picker</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/date-picker</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/dialog</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/dialog</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/dropdown-menu</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/dropdown-menu</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/empty</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/empty</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/field</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/field</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/form-field</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/form-field</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/hover-card</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/hover-card</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/icon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/icon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/input</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/input</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/input-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/input-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/input-otp</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/input-otp</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/item</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/item</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/kbd</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/kbd</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/label</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/label</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/menubar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/menubar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/navigation-menu</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/navigation-menu</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/pagination</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/pagination</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/popover</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/popover</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/progress</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/progress</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/radio-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/radio-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/resizable</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/resizable</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/scroll-area</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/scroll-area</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/select</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/select</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/separator</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/separator</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/sheet</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/sheet</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/sidebar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/sidebar</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/skeleton</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/skeleton</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/slider</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/slider</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/sonner</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/sonner</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/spinner</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/spinner</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/switch</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/switch</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/table</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/table</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/tabs</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/tabs</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/textarea</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/textarea</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/toggle</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/toggle</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/toggle-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/toggle-group</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/de/ui/tooltip</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://spartywind.com/en/ui/tooltip</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!--
+    UI-Demoseiten (/de/ui/*, /en/ui/*) sind bewusst NICHT in der Sitemap und
+    werden serverseitig auf "noindex, follow" gesetzt (siehe seo.server.ts).
+    Grund: ~56 generische Komponenten-Demoseiten mit duennem, austauschbarem
+    Inhalt -> kein Indexierungsziel, vermeidet "Gecrawlt - zurzeit nicht indexiert".
+  -->
 </urlset>

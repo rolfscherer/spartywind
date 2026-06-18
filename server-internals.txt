@@ -70,11 +70,11 @@ sudo certbot renew --dry-run
 </body>
 </html>
 
-pm2 start dist/spartywind/server/server.mjs --name "spartywind"
+PORT=3500 pm2 start dist/spartywind/server/server.mjs --name "spartywind"
 pm2 save
 sudo systemctl restart nginx
 
-pm2 start server/dist/index.js --name "spartywind-server"
+PORT=3501 pm2 start server/dist/index.js --name "spartywind-server"
 pm2 save
 
 

@@ -246,6 +246,7 @@ export class ProfileComponent implements OnInit {
       this.seo.updateMeta({
         title: this.transloco.translate('common.profile.seo.title'),
         description: this.transloco.translate('common.profile.seo.description'),
+        index: false,
       });
     });
   }

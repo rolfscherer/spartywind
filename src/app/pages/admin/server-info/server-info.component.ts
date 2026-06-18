@@ -406,6 +406,7 @@ export class ServerInfoComponent {
       this.seo.updateMeta({
         title: this.transloco.translate('admin.serverInfo.seo.title'),
         description: this.transloco.translate('admin.serverInfo.seo.description'),
+        index: false,
       });
     });
   }

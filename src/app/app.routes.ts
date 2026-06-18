@@ -86,8 +86,14 @@ export const routes: Routes = [
         pathMatch: 'full',
         loadComponent: () => import('./pages/home/home.component').then((m) => m.HomeComponent),
       },
+      {
+        // Unknown paths within a valid language render a real 404 page
+        // (HTTP status 404 is set via app.routes.server.ts).
+        path: '**',
+        loadComponent: () =>
+          import('./pages/not-found/not-found.component').then((m) => m.NotFoundComponent),
+      },
     ],
   },
   { path: '', redirectTo: 'de', pathMatch: 'full' },
-  { path: '**', redirectTo: 'de' },
 ];

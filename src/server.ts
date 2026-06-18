@@ -4,7 +4,7 @@ import {
   isMainModule,
   writeResponseToNodeResponse,
 } from '@angular/ssr/node';
-import express from 'express';
+import express, { NextFunction, Request, Response } from 'express';
 import { join } from 'node:path';
 
 const browserDistFolder = join(import.meta.dirname, '../browser');
@@ -42,6 +42,49 @@ app.use((req, res, next) => {
     .handle(req)
     .then((response) => (response ? writeResponseToNodeResponse(response, res) : next()))
     .catch(next);
+});
+
+/**
+ * Zentrale Fehlerbehandlung fuer SSR.
+ *
+ * Faengt Render-/Upstream-Fehler ab, loggt sie strukturiert (statt einen
+ * unbehandelten Promise-Reject die Node-App abstuerzen zu lassen -> 502)
+ * und liefert eine saubere HTTP 500-Antwort mit `X-Robots-Tag: noindex`,
+ * damit Google die Fehlerseite nicht indexiert.
+ */
+app.use((err: unknown, req: Request, res: Response, _next: NextFunction) => {
+  const message = err instanceof Error ? err.stack || err.message : String(err);
+  console.error(`[SSR][500] ${req.method} ${req.originalUrl} -> ${message}`);
+
+  if (res.headersSent) {
+    return;
+  }
+
+  res.status(500);
+  res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  res.setHeader('X-Robots-Tag', 'noindex');
+  res.setHeader('Cache-Control', 'no-store');
+  res.end(
+    '<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">' +
+      '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+      '<meta name="robots" content="noindex, nofollow">' +
+      '<title>500 – Serverfehler | Spartywind</title></head>' +
+      '<body style="font-family:system-ui,sans-serif;text-align:center;padding:4rem 1rem">' +
+      '<h1>500 – Serverfehler</h1>' +
+      '<p>Es ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es später erneut.</p>' +
+      '<p><a href="/de/">Zur Startseite</a></p>' +
+      '</body></html>',
+  );
+});
+
+/**
+ * Letzte Sicherung: unbehandelte Fehler loggen, statt den Prozess zu beenden.
+ */
+process.on('unhandledRejection', (reason) => {
+  console.error('[SSR][unhandledRejection]', reason);
+});
+process.on('uncaughtException', (error) => {
+  console.error('[SSR][uncaughtException]', error);
 });
 
 /**

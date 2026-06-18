@@ -360,6 +360,7 @@ export class UserManagementComponent {
       this.seo.updateMeta({
         title: this.transloco.translate('admin.userManagement.seo.title'),
         description: this.transloco.translate('admin.userManagement.seo.description'),
+        index: false,
       });
     });
   }

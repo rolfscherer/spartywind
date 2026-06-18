@@ -102,6 +102,7 @@ export class LoginComponent {
       this.seo.updateMeta({
         title: this.transloco.translate('common.login.seo.title'),
         description: this.transloco.translate('common.login.seo.description'),
+        index: false,
       });
     });
   }

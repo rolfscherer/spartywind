@@ -420,6 +420,7 @@ export class FilesystemComponent {
       this.seo.updateMeta({
         title: this.transloco.translate('admin.filesystem.seo.title'),
         description: this.transloco.translate('admin.filesystem.seo.description'),
+        index: false,
       });
     });
   }

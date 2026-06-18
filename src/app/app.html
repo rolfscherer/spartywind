@@ -40,6 +40,11 @@
           <div class="w-full">
             <router-outlet />
           </div>
+          <!--
+            Nicht-deferred Footer: liefert crawlbare interne <a routerLink>-Links
+            bereits im SSR-HTML (die Sidebar ist via @defer nicht im initialen HTML).
+          -->
+          <app-footer />
         </ng-scrollbar>
       </div>
     </div>
