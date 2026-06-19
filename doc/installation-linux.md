@@ -127,7 +127,7 @@ Nginx erwartet den Browser-Build unter `/var/www/html/spartywind.com/browser`
 
 ```bash
 sudo mkdir -p /var/www/html/spartywind.com
-sudo rsync -a --delete /opt/spartywind/dist/spartywind/browser/ \
+sudo rsync -a --delete /root/dev/spartywind/dist/spartywind/browser/ \
   /var/www/html/spartywind.com/browser/
 sudo chown -R www-data:www-data /var/www/html/spartywind.com
 ```
@@ -140,7 +140,7 @@ Die mitgelieferte `ecosystem.config.cjs` startet SSR (`:3500`) und API (`:3501`)
 mit den korrekten Ports passend zur Nginx-Konfiguration.
 
 ```bash
-cd /opt/spartywind
+cd /root/dev/spartywind
 pm2 start ecosystem.config.cjs
 pm2 status                       # beide Apps "online"?
 pm2 logs spartywind-ssr --lines 50
@@ -270,6 +270,7 @@ sudo systemctl reload nginx
 | `nginx -t` schlägt fehl         | fehlende Zertifikate (Schritt 8) oder fehlendes `ngx_brotli`-Modul       |
 | Seiten ohne Inhalt / leeres HTML| SSR-Prozess prüfen; Nginx darf keinen `index.csr.html`-Fallback nutzen   |
 | `404`/`5xx` häufen sich         | `sudo tail -n 100 /var/log/nginx/error.log`, `pm2 logs`                  |
+| Build: `An error occurred while extracting routes` / `this.manifest.allowedHosts is not iterable` | Versions-Drift der `@angular/*`-Pakete (z. B. `@angular/ssr` 21.2.x, aber `@angular/build` 21.1.x). **Lösung:** `npm ci` statt `npm install` verwenden (hält das Lockfile, alle Pakete auf `21.1.4`). Falls schon gedriftet: `rm -rf node_modules package-lock.json && npm install` mit den exakt gepinnten Versionen aus `package.json`, danach `npm run build`. |
 
 Wichtige Logs:
 
