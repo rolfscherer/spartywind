@@ -160,6 +160,16 @@ import { toSignal } from '@angular/core/rxjs-interop';
           class="mt-8 flex flex-col gap-2 border-t border-slate-100 dark:border-zinc-900 pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between"
         >
           <p>© {{ year }} Spartywind</p>
+          <p>
+            Entwickelt von
+            <a
+              class="hover:text-primary hover:underline"
+              href="https://allerate.com"
+              target="_blank"
+              rel="noopener"
+              >allerate</a
+            >
+          </p>
           <a class="hover:text-primary hover:underline" [routerLink]="['/', otherLang()]">{{
             otherLangLabel()
           }}</a>

@@ -216,6 +216,16 @@ import { TranslocoPipe } from '@jsverse/transloco';
 
       <footer class="mt-16 pt-10 border-t text-center text-muted-foreground">
         <p>{{ 'about.gettingStarted.footer' | transloco }}</p>
+        <p class="mt-2">
+          Entwickelt von
+          <a
+            href="https://allerate.com"
+            target="_blank"
+            rel="noopener"
+            class="text-primary hover:underline"
+            >allerate</a
+          >
+        </p>
       </footer>
     </div>
   `,
